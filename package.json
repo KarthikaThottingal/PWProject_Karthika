@@ -1,0 +1,29 @@
+{
+  "name": "pwproject_karthika",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "@cucumber/pretty-formatter": "^3.2.0",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0",
+    "cucumber-html-reporter": "^7.2.0",
+    "dotenv": "^17.3.1",
+    "exceljs": "^4.4.0",
+    "expect": "^30.3.0",
+    "playwright-bdd": "^8.5.0",
+    "ts-node": "^10.9.2"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "uninstall": "^0.0.0"
+  }
+}
